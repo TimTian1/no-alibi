@@ -1,6 +1,7 @@
 {
   "name": "juzhongshi-desktop",
   "private": true,
+  "author": "TimTian",
   "version": "0.1.0",
   "type": "module",
   "scripts": {

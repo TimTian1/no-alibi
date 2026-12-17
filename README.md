@@ -1,5 +1,7 @@
 # 局中事
 
+**本版作者 [TimTian](https://github.com/TimTian1/)** · © 2026 TimTian · [版权说明](COPYRIGHT.md) · [下载最新版](https://github.com/TimTian1/no-alibi/releases/latest)
+
 《局中事》是一款可离线游玩的中文单人游戏。主菜单有两个入口。
 
 - **生涯模式**。从八种任职经历中选一项进入澄川县，处理工程、人事和家庭事务，或打开原有角色继续游玩。「市井家书」也从这里进入，以普通人的视角串起十一段历史。

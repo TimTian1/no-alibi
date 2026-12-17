@@ -7,5 +7,5 @@
     "windows": [],
     "security": {"csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src ipc: http://ipc.localhost 'self'; object-src 'none'; base-uri 'none'"}
   },
-  "bundle": {"active": true, "targets": ["app"], "macOS": {"minimumSystemVersion": "12.0"}}
+  "bundle": {"active": true, "copyright": "Copyright © 2026 TimTian", "targets": ["app"], "macOS": {"minimumSystemVersion": "12.0"}}
 }
